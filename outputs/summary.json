@@ -1,0 +1,16 @@
+{
+  "k": 2.0,
+  "min_count": 3,
+  "alerts": 5836,
+  "true_alerts": 332,
+  "precision": 0.0568882796435915,
+  "recalls": 29393,
+  "recalls_caught": 567,
+  "recall_coverage": 0.01929030721600381,
+  "f1": 0.028811046162812628,
+  "median_lead_months": 6.0,
+  "random_any_month": 0.04139912491034787,
+  "random_busy_month": 0.06451884962469427,
+  "lift_vs_busy_month": 0.8817311525935483,
+  "synthetic_data": false
+}

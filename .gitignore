@@ -1,0 +1,5 @@
+data/raw/*
+data/sample/
+*.duckdb
+outputs_sample/
+__pycache__/
